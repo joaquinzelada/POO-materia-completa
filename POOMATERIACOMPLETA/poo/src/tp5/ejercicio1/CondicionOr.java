@@ -1,0 +1,17 @@
+package tp5.ejercicio1;
+
+public class CondicionOr extends Condicion{
+	private Condicion c1, c2;
+
+	public CondicionOr(Condicion c1, Condicion c2) {
+		super();
+		this.c1 = c1;
+		this.c2 = c2;
+	}
+
+	@Override
+	public boolean cumple(Ficha ficha) {
+		return c1.cumple(ficha) || c2.cumple(ficha);
+	}
+	
+}
