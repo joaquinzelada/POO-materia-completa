@@ -1,9 +1,5 @@
 package tp6.ejercicio3;
 
-import java.security.interfaces.EdECKey;
-
-import tp6.ejercicio2.ElementoFileSystem;
-
 public abstract class Envio {
 	private int tracking;
 

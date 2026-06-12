@@ -40,7 +40,6 @@ public class Nodo implements Comparable<Nodo> {
 		return this.dato-o.getDato();
 	}
 
-	@Override
 	public void ejemplo1() {
 		// TODO Auto-generated method stub
 		
