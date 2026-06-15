@@ -16,7 +16,6 @@ public class Articulo extends ElementoTrad{
 		elementos.add(ee);
 	}
 
-
 	@Override
 	public ElementoTrad traducir(Idioma idiomaDestino) {
 		Articulo copiaTraducida = new Articulo(idiomaDestino, titulo);
@@ -48,7 +47,5 @@ public class Articulo extends ElementoTrad{
         }
         return suma;
 	}
-	
-	
 	
 }
